@@ -1,0 +1,34 @@
+key: vortex_shedding
+title: 원기둥 뒤 와류 방출
+reference: White §5.4 (Strouhal 수)
+variables:
+- symbol: f
+  name: 방출 주파수
+  dimension: T^-1
+  quantity_type: frequency
+  is_dependent: true
+- symbol: V
+  name: 유속
+  dimension: L T^-1
+  quantity_type: velocity
+  is_dependent: false
+- symbol: L
+  name: 원기둥 지름
+  dimension: L
+  quantity_type: length
+  is_dependent: false
+- symbol: rho
+  name: 밀도
+  dimension: M L^-3
+  quantity_type: density
+  is_dependent: false
+- symbol: mu
+  name: 점성계수
+  dimension: M L^-1 T^-1
+  quantity_type: dynamic_viscosity
+  is_dependent: false
+natural_language: 원기둥 뒤 와류 방출 주파수 f는 유속 V, 원기둥 지름 L, 밀도 rho, 점성 mu에 의존한다. 무차원군을 도출해줘.
+expected_numbers:
+- Re
+- St
+expected_pi_count: 2

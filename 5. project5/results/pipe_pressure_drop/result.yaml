@@ -1,0 +1,39 @@
+key: pipe_pressure_drop
+title: 파이프 내 압력강하
+reference: White §5.4 (관유동 무차원화)
+n_vars: 7
+rank: 3
+n_pi: 4
+pi_groups_ascii:
+- dp / V^2*rho
+- Lp / D
+- eps / D
+- mu / D*V*rho
+pi_groups_latex:
+- \frac{\Delta p}{V^{2} \rho}
+- \frac{Lp}{D}
+- \frac{\epsilon}{D}
+- \frac{\mu}{D V \rho}
+identified:
+- Eu (Euler number)
+- '기하학적 비 (길이들의 비, 예: L/D · 상대조도 eps/D)'
+- '기하학적 비 (길이들의 비, 예: L/D · 상대조도 eps/D)'
+- Re (Reynolds number) (inverse, Pi = Re^-1)
+identified_symbols:
+- Eu
+- Re
+expected_symbols:
+- Eu
+- Re
+expected_pi_count: 4
+cross_checked: true
+passed: true
+steps:
+- Π1 = dp · (D, V, rho)^e  →  dp / V^2*rho
+- Π2 = Lp · (D, V, rho)^e  →  Lp / D
+- Π3 = eps · (D, V, rho)^e  →  eps / D
+- Π4 = mu · (D, V, rho)^e  →  mu / D*V*rho
+repeating:
+- D
+- V
+- rho

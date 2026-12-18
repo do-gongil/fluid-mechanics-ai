@@ -1,0 +1,45 @@
+key: pipe_pressure_drop
+title: 파이프 내 압력강하
+reference: White §5.4 (관유동 무차원화)
+variables:
+- symbol: dp
+  name: 압력강하
+  dimension: M L^-1 T^-2
+  quantity_type: pressure
+  is_dependent: true
+- symbol: D
+  name: 관 지름
+  dimension: L
+  quantity_type: length
+  is_dependent: false
+- symbol: Lp
+  name: 관 길이
+  dimension: L
+  quantity_type: length
+  is_dependent: false
+- symbol: eps
+  name: 표면 거칠기
+  dimension: L
+  quantity_type: roughness
+  is_dependent: false
+- symbol: V
+  name: 평균 유속
+  dimension: L T^-1
+  quantity_type: velocity
+  is_dependent: false
+- symbol: rho
+  name: 밀도
+  dimension: M L^-3
+  quantity_type: density
+  is_dependent: false
+- symbol: mu
+  name: 점성계수
+  dimension: M L^-1 T^-1
+  quantity_type: dynamic_viscosity
+  is_dependent: false
+natural_language: 파이프 내 유동에서 압력강하 dp에 영향을 주는 변수를 분석해줘. 관 지름 D, 관 길이 Lp, 표면 거칠기 eps,
+  평균 유속 V, 밀도 rho, 점성 mu를 고려한다.
+expected_numbers:
+- Eu
+- Re
+expected_pi_count: 4

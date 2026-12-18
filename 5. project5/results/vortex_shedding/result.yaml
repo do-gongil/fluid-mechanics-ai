@@ -1,0 +1,31 @@
+key: vortex_shedding
+title: 원기둥 뒤 와류 방출
+reference: White §5.4 (Strouhal 수)
+n_vars: 5
+rank: 3
+n_pi: 2
+pi_groups_ascii:
+- f*L / V
+- mu / V*L*rho
+pi_groups_latex:
+- \frac{f L}{V}
+- \frac{\mu}{V L \rho}
+identified:
+- St (Strouhal number)
+- Re (Reynolds number) (inverse, Pi = Re^-1)
+identified_symbols:
+- Re
+- St
+expected_symbols:
+- Re
+- St
+expected_pi_count: 2
+cross_checked: true
+passed: true
+steps:
+- Π1 = f · (V, L, rho)^e  →  f*L / V
+- Π2 = mu · (V, L, rho)^e  →  mu / V*L*rho
+repeating:
+- V
+- L
+- rho

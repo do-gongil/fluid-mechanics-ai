@@ -1,0 +1,29 @@
+# 과제 외 자료 (강의 녹음, 교재, 퀴즈, 필기, 과제 설명서)
+/중간고사/
+/기말고사/
+/유체역학필기/
+/*.pdf
+/*.zip
+
+# 제출용 패키지 (중복본)
+202312429_*/
+*.zip
+
+# 보고서 / 대화 로그
+*.docx
+*.pptx
+*.pdf
+prompt_log.md
+개발_대화_기록.md
+대화_로그_부록.txt
+
+# 캐시
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+report/
+package_submission.py
+CLAUDE.md

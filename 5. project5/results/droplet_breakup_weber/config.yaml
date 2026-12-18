@@ -1,0 +1,29 @@
+key: droplet_breakup_weber
+title: 액적 분열 (표면장력)
+reference: White §5.4 (Weber 수)
+variables:
+- symbol: rho
+  name: 기체 밀도
+  dimension: M L^-3
+  quantity_type: density
+  is_dependent: false
+- symbol: V
+  name: 상대속도
+  dimension: L T^-1
+  quantity_type: velocity
+  is_dependent: false
+- symbol: D
+  name: 액적 지름
+  dimension: L
+  quantity_type: length
+  is_dependent: false
+- symbol: sigma
+  name: 표면장력
+  dimension: M T^-2
+  quantity_type: surface_tension
+  is_dependent: false
+natural_language: 기체 흐름 속 액적의 분열은 기체 밀도 rho, 상대속도 V, 액적 지름 D, 표면장력 sigma에 지배된다. 무차원군을
+  구해줘.
+expected_numbers:
+- We
+expected_pi_count: 1

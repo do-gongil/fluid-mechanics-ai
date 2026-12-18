@@ -1,0 +1,41 @@
+key: compressible_drag
+title: 압축성 고속 유동의 항력
+reference: White §5.4 (Mach 수)
+variables:
+- symbol: F
+  name: 항력
+  dimension: M L T^-2
+  quantity_type: force
+  is_dependent: true
+- symbol: L
+  name: 특성 길이
+  dimension: L
+  quantity_type: length
+  is_dependent: false
+- symbol: V
+  name: 유속
+  dimension: L T^-1
+  quantity_type: velocity
+  is_dependent: false
+- symbol: rho
+  name: 밀도
+  dimension: M L^-3
+  quantity_type: density
+  is_dependent: false
+- symbol: mu
+  name: 점성계수
+  dimension: M L^-1 T^-1
+  quantity_type: dynamic_viscosity
+  is_dependent: false
+- symbol: a
+  name: 음속
+  dimension: L T^-1
+  quantity_type: sound_speed
+  is_dependent: false
+natural_language: 고속(압축성) 유동에서 물체의 항력 F는 특성 길이 L, 유속 V, 밀도 rho, 점성 mu, 그리고 음속 a에 의존한다.
+  무차원군을 도출해줘.
+expected_numbers:
+- C_F
+- Ma
+- Re
+expected_pi_count: 3

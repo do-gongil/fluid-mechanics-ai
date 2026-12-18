@@ -1,0 +1,20 @@
+# Project 5-1 — AI 기반 자동 차원해석 엔진 및 상사법칙 도출기
+# Dependencies. Tested locally on Python 3.11 (sympy 1.14, numpy 2.4).
+#
+# numpy is unpinned (1.24+ or 2.x) for environment compatibility — forcing
+# numpy < 2 breaks pandas on environments compiled against numpy 2.x
+# (Google Colab as of 2026). 본 프로젝트 코드는 1.24+/2.x 모두에서 동작한다.
+
+sympy>=1.12          # 정확한 유리수 영공간(null space) — Pi 엔진 핵심
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+pandas>=2.0          # Streamlit 차원행렬 표시 + 검증 결과 표
+anthropic>=0.39      # 수행 과제 3: Claude API 변수 추출 (LLM 연동)
+streamlit>=1.30      # 대화형 데모 인터페이스
+python-dotenv>=1.0   # .env에서 ANTHROPIC_API_KEY 로드
+pyyaml>=6.0          # results/<example>/config.yaml, result.yaml
+networkx>=3.0        # (선택) Pi 그룹 의존 구조 시각화
+python-docx>=1.1     # 보고서 report.docx 생성
+pytest>=7.4
+pytest-cov>=4.1

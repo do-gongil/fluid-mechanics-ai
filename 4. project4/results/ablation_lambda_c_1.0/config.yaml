@@ -1,0 +1,13 @@
+case: poiseuille
+Re: 100.0
+n_coll: 3000
+n_bc: 80
+adam_epochs: 3000
+lbfgs_iters: 0
+lam_c: 1.0
+lam_m: 1.0
+lam_bc_warmup: 100.0
+lam_bc_main: 10.0
+lam_p: 1.0
+warmup_epochs: 1000
+seed: 42

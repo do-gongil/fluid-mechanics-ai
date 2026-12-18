@@ -1,0 +1,25 @@
+key: droplet_breakup_weber
+title: 액적 분열 (표면장력)
+reference: White §5.4 (Weber 수)
+n_vars: 4
+rank: 3
+n_pi: 1
+pi_groups_ascii:
+- sigma / rho*V^2*D
+pi_groups_latex:
+- \frac{\sigma}{\rho V^{2} D}
+identified:
+- We (Weber number) (inverse, Pi = We^-1)
+identified_symbols:
+- We
+expected_symbols:
+- We
+expected_pi_count: 1
+cross_checked: true
+passed: true
+steps:
+- Π1 = sigma · (rho, V, D)^e  →  sigma / rho*V^2*D
+repeating:
+- rho
+- V
+- D

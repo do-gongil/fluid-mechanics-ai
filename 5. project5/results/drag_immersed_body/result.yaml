@@ -1,0 +1,31 @@
+key: drag_immersed_body
+title: 잠긴 물체의 항력
+reference: White §5.3 (항력 차원해석)
+n_vars: 5
+rank: 3
+n_pi: 2
+pi_groups_ascii:
+- F / L^2*V^2*rho
+- mu / L*V*rho
+pi_groups_latex:
+- \frac{F}{L^{2} V^{2} \rho}
+- \frac{\mu}{L V \rho}
+identified:
+- C_F (Force/Drag coefficient)
+- Re (Reynolds number) (inverse, Pi = Re^-1)
+identified_symbols:
+- C_F
+- Re
+expected_symbols:
+- C_F
+- Re
+expected_pi_count: 2
+cross_checked: true
+passed: true
+steps:
+- Π1 = F · (L, V, rho)^e  →  F / L^2*V^2*rho
+- Π2 = mu · (L, V, rho)^e  →  mu / L*V*rho
+repeating:
+- L
+- V
+- rho

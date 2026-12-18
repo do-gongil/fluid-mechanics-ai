@@ -1,0 +1,31 @@
+key: ship_wave_resistance
+title: 선박의 조파저항 (자유표면)
+reference: White §5.5 (자유표면 상사)
+n_vars: 5
+rank: 3
+n_pi: 2
+pi_groups_ascii:
+- F / L^2*V^2*rho
+- L*g / V^2
+pi_groups_latex:
+- \frac{F}{L^{2} V^{2} \rho}
+- \frac{L g}{V^{2}}
+identified:
+- C_F (Force/Drag coefficient)
+- Fr (Froude number) (Pi = Fr^-2)
+identified_symbols:
+- C_F
+- Fr
+expected_symbols:
+- C_F
+- Fr
+expected_pi_count: 2
+cross_checked: true
+passed: true
+steps:
+- Π1 = F · (L, V, rho)^e  →  F / L^2*V^2*rho
+- Π2 = g · (L, V, rho)^e  →  L*g / V^2
+repeating:
+- L
+- V
+- rho

@@ -1,0 +1,369 @@
+[
+  {
+    "key": "drag_immersed_body",
+    "natural_language": "잠긴 물체에 작용하는 항력 F는 물체의 특성 길이 L, 유속 V, 유체 밀도 rho, 점성계수 mu에 의존한다. 관련 무차원군을 도출해줘.",
+    "problem_summary": "잠긴 물체의 항력",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "F",
+        "name": "항력",
+        "dimensions": {
+          "M": 1,
+          "L": 1,
+          "T": -2
+        },
+        "quantity_type": "force",
+        "is_dependent": true
+      },
+      {
+        "symbol": "L",
+        "name": "특성 길이",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "V",
+        "name": "유속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "rho",
+        "name": "밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "mu",
+        "name": "점성계수",
+        "dimensions": {
+          "M": 1,
+          "L": -1,
+          "T": -1
+        },
+        "quantity_type": "dynamic_viscosity",
+        "is_dependent": false
+      }
+    ]
+  },
+  {
+    "key": "pipe_pressure_drop",
+    "natural_language": "파이프 내 유동에서 압력강하 dp에 영향을 주는 변수를 분석해줘. 관 지름 D, 관 길이 Lp, 표면 거칠기 eps, 평균 유속 V, 밀도 rho, 점성 mu를 고려한다.",
+    "problem_summary": "파이프 내 압력강하",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "dp",
+        "name": "압력강하",
+        "dimensions": {
+          "M": 1,
+          "L": -1,
+          "T": -2
+        },
+        "quantity_type": "pressure",
+        "is_dependent": true
+      },
+      {
+        "symbol": "D",
+        "name": "관 지름",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "Lp",
+        "name": "관 길이",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "eps",
+        "name": "표면 거칠기",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "roughness",
+        "is_dependent": false
+      },
+      {
+        "symbol": "V",
+        "name": "평균 유속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "rho",
+        "name": "밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "mu",
+        "name": "점성계수",
+        "dimensions": {
+          "M": 1,
+          "L": -1,
+          "T": -1
+        },
+        "quantity_type": "dynamic_viscosity",
+        "is_dependent": false
+      }
+    ]
+  },
+  {
+    "key": "ship_wave_resistance",
+    "natural_language": "선박의 조파저항 F는 선체 길이 L, 선속 V, 물의 밀도 rho, 중력가속도 g에 의존한다. 무차원군을 도출해줘.",
+    "problem_summary": "선박의 조파저항 (자유표면)",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "F",
+        "name": "조파저항",
+        "dimensions": {
+          "M": 1,
+          "L": 1,
+          "T": -2
+        },
+        "quantity_type": "force",
+        "is_dependent": true
+      },
+      {
+        "symbol": "L",
+        "name": "선체 길이",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "V",
+        "name": "선속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "rho",
+        "name": "물 밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "g",
+        "name": "중력가속도",
+        "dimensions": {
+          "L": 1,
+          "T": -2
+        },
+        "quantity_type": "gravity",
+        "is_dependent": false
+      }
+    ]
+  },
+  {
+    "key": "droplet_breakup_weber",
+    "natural_language": "기체 흐름 속 액적의 분열은 기체 밀도 rho, 상대속도 V, 액적 지름 D, 표면장력 sigma에 지배된다. 무차원군을 구해줘.",
+    "problem_summary": "액적 분열 (표면장력)",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "rho",
+        "name": "기체 밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "V",
+        "name": "상대속도",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "D",
+        "name": "액적 지름",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "sigma",
+        "name": "표면장력",
+        "dimensions": {
+          "M": 1,
+          "T": -2
+        },
+        "quantity_type": "surface_tension",
+        "is_dependent": false
+      }
+    ]
+  },
+  {
+    "key": "vortex_shedding",
+    "natural_language": "원기둥 뒤 와류 방출 주파수 f는 유속 V, 원기둥 지름 L, 밀도 rho, 점성 mu에 의존한다. 무차원군을 도출해줘.",
+    "problem_summary": "원기둥 뒤 와류 방출",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "f",
+        "name": "방출 주파수",
+        "dimensions": {
+          "T": -1
+        },
+        "quantity_type": "frequency",
+        "is_dependent": true
+      },
+      {
+        "symbol": "V",
+        "name": "유속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "L",
+        "name": "원기둥 지름",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "rho",
+        "name": "밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "mu",
+        "name": "점성계수",
+        "dimensions": {
+          "M": 1,
+          "L": -1,
+          "T": -1
+        },
+        "quantity_type": "dynamic_viscosity",
+        "is_dependent": false
+      }
+    ]
+  },
+  {
+    "key": "compressible_drag",
+    "natural_language": "고속(압축성) 유동에서 물체의 항력 F는 특성 길이 L, 유속 V, 밀도 rho, 점성 mu, 그리고 음속 a에 의존한다. 무차원군을 도출해줘.",
+    "problem_summary": "압축성 고속 유동의 항력",
+    "source": "examples",
+    "variables": [
+      {
+        "symbol": "F",
+        "name": "항력",
+        "dimensions": {
+          "M": 1,
+          "L": 1,
+          "T": -2
+        },
+        "quantity_type": "force",
+        "is_dependent": true
+      },
+      {
+        "symbol": "L",
+        "name": "특성 길이",
+        "dimensions": {
+          "L": 1
+        },
+        "quantity_type": "length",
+        "is_dependent": false
+      },
+      {
+        "symbol": "V",
+        "name": "유속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "velocity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "rho",
+        "name": "밀도",
+        "dimensions": {
+          "M": 1,
+          "L": -3
+        },
+        "quantity_type": "density",
+        "is_dependent": false
+      },
+      {
+        "symbol": "mu",
+        "name": "점성계수",
+        "dimensions": {
+          "M": 1,
+          "L": -1,
+          "T": -1
+        },
+        "quantity_type": "dynamic_viscosity",
+        "is_dependent": false
+      },
+      {
+        "symbol": "a",
+        "name": "음속",
+        "dimensions": {
+          "L": 1,
+          "T": -1
+        },
+        "quantity_type": "sound_speed",
+        "is_dependent": false
+      }
+    ]
+  }
+]

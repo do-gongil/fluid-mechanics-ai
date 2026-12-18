@@ -1,0 +1,37 @@
+key: compressible_drag
+title: 압축성 고속 유동의 항력
+reference: White §5.4 (Mach 수)
+n_vars: 6
+rank: 3
+n_pi: 3
+pi_groups_ascii:
+- F / L^2*V^2*rho
+- mu / L*V*rho
+- a / V
+pi_groups_latex:
+- \frac{F}{L^{2} V^{2} \rho}
+- \frac{\mu}{L V \rho}
+- \frac{a}{V}
+identified:
+- C_F (Force/Drag coefficient)
+- Re (Reynolds number) (inverse, Pi = Re^-1)
+- Ma (Mach number) (inverse, Pi = Ma^-1)
+identified_symbols:
+- C_F
+- Ma
+- Re
+expected_symbols:
+- C_F
+- Ma
+- Re
+expected_pi_count: 3
+cross_checked: true
+passed: true
+steps:
+- Π1 = F · (L, V, rho)^e  →  F / L^2*V^2*rho
+- Π2 = mu · (L, V, rho)^e  →  mu / L*V*rho
+- Π3 = a · (L, V, rho)^e  →  a / V
+repeating:
+- L
+- V
+- rho
